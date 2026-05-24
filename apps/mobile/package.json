@@ -1,0 +1,38 @@
+{
+  "name": "@wxwordtool/mobile",
+  "version": "0.2.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "android:apk:debug": "cd android && gradlew.bat assembleDebug",
+    "android:apk:release": "cd android && gradlew.bat assembleRelease",
+    "android:aab:release": "cd android && gradlew.bat bundleRelease",
+    "android:devices": "adb devices -l",
+    "typecheck": "tsc --noEmit",
+    "ios": "expo run:ios"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^14.1.0",
+    "@wxwordtool/domain": "0.1.0",
+    "expo": "~53.0.0",
+    "expo-constants": "~17.1.8",
+    "expo-file-system": "~18.1.11",
+    "expo-linking": "~7.1.7",
+    "expo-print": "~14.1.4",
+    "expo-router": "~5.1.11",
+    "expo-sharing": "~13.1.5",
+    "expo-sqlite": "~15.2.14",
+    "react": "19.0.0",
+    "react-native": "0.79.6",
+    "react-native-safe-area-context": "5.4.0",
+    "react-native-screens": "~4.11.1",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@react-native-community/cli": "18.0.1",
+    "@types/react": "19.0.10",
+    "typescript": "~5.8.3"
+  }
+}

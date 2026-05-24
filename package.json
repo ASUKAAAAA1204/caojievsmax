@@ -1,0 +1,44 @@
+{
+  "name": "wxwordtool",
+  "version": "1.0.0",
+  "description": "Mobile-first Chinese vocabulary study tool built with Expo and React Native.",
+  "main": "index.js",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build:offline-dictionary": "node scripts/build-offline-dictionary.js",
+    "validate:offline-lexicon": "node scripts/validate-offline-lexicon-csv.js",
+    "validate:uncommon-inputs": "node scripts/validate-uncommon-inputs-csv.js",
+    "audit:mobile-output": "node scripts/audit-mobile-output-quality.js",
+    "audit:phrase-output": "node scripts/audit-phrase-output-quality.js",
+    "audit:all-output": "node scripts/audit-all-output-quality.js",
+    "quality:lexicon": "node scripts/audit-lexicon-product-quality.js",
+    "quality:gate": "node scripts/audit-lexicon-product-quality.js --fail-on-issues && node tests/lexicon-product-quality-tests.js",
+    "quality:test": "node tests/lexicon-product-quality-tests.js",
+    "summarize:offline-output": "node scripts/write-input-output-summary.js",
+    "test": "node tests/generator-tests.js && node tests/cet-theme-tests.js && node tests/offline-dictionary-tests.js && node tests/dictionary-service-tests.js && node tests/mobile-offline-generator-quality-tests.js && node tests/mobile-local-generator-behavior-tests.js && node scripts/audit-all-output-quality.js",
+    "test:domain": "node packages/domain/tests/run-tests.js",
+    "mobile:start": "npm run start --workspace @wxwordtool/mobile",
+    "mobile:android": "npm run android --workspace @wxwordtool/mobile",
+    "mobile:apk:debug": "npm --workspace @wxwordtool/mobile run android:apk:debug",
+    "mobile:apk:release": "npm --workspace @wxwordtool/mobile run android:apk:release",
+    "mobile:aab:release": "npm --workspace @wxwordtool/mobile run android:aab:release",
+    "mobile:devices": "npm --workspace @wxwordtool/mobile run android:devices"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "minisearch": "^7.2.0",
+    "react-native-screens": "4.11.1",
+    "segmentit": "^2.0.3"
+  },
+  "overrides": {
+    "@types/react": "19.0.10",
+    "react-native-safe-area-context": "5.4.0",
+    "react-native-screens": "4.11.1"
+  }
+}

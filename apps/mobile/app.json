@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "WXWordTool",
+    "slug": "wxwordtool",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "icon": "./assets/app-icon.png",
+    "scheme": "wxwordtool",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/app-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F6EFE4"
+    },
+    "android": {
+      "package": "com.wxwordtool.mobile",
+      "versionCode": 1,
+      "blockedPermissions": [
+        "android.permission.INTERNET",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.VIBRATE"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/app-icon.png",
+        "backgroundColor": "#F6EFE4"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "input": "大学生活",
+    "category": "校园教育",
+    "tokens": ["college", "campus", "student", "academic"],
+    "minApprovedWords": 20,
+    "mustHave": ["学习", "课程", "校园"]
+  },
+  {
+    "input": "人工智能",
+    "category": "科技网络",
+    "tokens": ["artificial", "intelligence", "technology", "ai"],
+    "minApprovedWords": 20,
+    "mustHave": ["人工智能", "数据", "算法"]
+  },
+  {
+    "input": "食品安全",
+    "category": "健康生活",
+    "tokens": ["food", "safety", "health", "nutrition"],
+    "minApprovedWords": 20,
+    "mustHave": ["食品", "安全", "健康"],
+    "forbidden": ["network security", "low-carbon lifestyle"]
+  },
+  {
+    "input": "绿色金融",
+    "category": "环境生态",
+    "tokens": ["green", "finance", "sustainable", "environment"],
+    "minApprovedWords": 20,
+    "mustHave": ["绿色", "金融", "资源"],
+    "forbidden": ["墨绿色"]
+  },
+  {
+    "input": "数字鸿沟",
+    "category": "科技网络",
+    "tokens": ["digital", "data", "online", "technology"],
+    "minApprovedWords": 20,
+    "mustHave": ["数字", "网络", "数据"]
+  },
+  {
+    "input": "心理健康",
+    "category": "健康生活",
+    "tokens": ["mental", "health", "stress", "emotion"],
+    "minApprovedWords": 20,
+    "mustHave": ["心理", "健康", "压力"]
+  },
+  {
+    "input": "职业规划",
+    "category": "就业职场",
+    "tokens": ["career", "job", "work", "plan"],
+    "minApprovedWords": 20,
+    "mustHave": ["职业", "工作", "就业"]
+  },
+  {
+    "input": "环境保护",
+    "category": "环境生态",
+    "tokens": ["environment", "protection", "green", "sustainable"],
+    "minApprovedWords": 20,
+    "mustHave": ["环境", "环保", "低碳"]
+  },
+  {
+    "input": "网络安全",
+    "category": "科技网络",
+    "tokens": ["network", "security", "privacy", "data"],
+    "minApprovedWords": 20,
+    "mustHave": ["网络", "安全", "隐私"]
+  },
+  {
+    "input": "文化交流",
+    "category": "文化旅游",
+    "tokens": ["culture", "exchange", "communication", "heritage"],
+    "minApprovedWords": 20,
+    "mustHave": ["文化", "交流", "传统"]
+  }
+]
