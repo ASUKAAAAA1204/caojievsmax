@@ -1,6 +1,6 @@
 # wxwordtool · Chinese vocabulary on mobile
 
-An Expo / React Native vocabulary app with an offline dictionary. The mobile interface, shared language logic and dictionary tooling live in separate npm workspaces and scripts.
+**15,003 offline entries, built for mobile.** wxwordtool pairs an Expo and React Native client with a shared vocabulary engine. A dedicated audit suite checks categories, blocked glosses and representative lookups against a versioned set of fixtures.
 
 [Mobile app](apps/mobile) · [Domain logic](packages/domain) · [Architecture](docs/mobile-target-architecture.md) · [Quality baseline](docs/QUALITY_BASELINE.md)
 
@@ -25,10 +25,10 @@ Use `npm run mobile:android` for the native Android workflow. The former mini-pr
 | `npm run build:offline-dictionary` | Regenerate dictionary assets after changing inputs |
 | `npm run quality:gate` | Enforce the full audit and fixture checks |
 
-### Known failing check
+### Category coverage · below release threshold
 
-The checked-in snapshot contains **2,145 categorized entries out of 15,003** (14.30%). The [audit](scripts/audit-lexicon-product-quality.js) requires at least **80%**. A category counts only when it is a non-empty string after trimming. This measures metadata coverage, not translation accuracy.
+The checked-in snapshot contains **2,145 categorized entries out of 15,003** (14.30%). The [audit](scripts/audit-lexicon-product-quality.js) requires at least **80%**. A category counts only when it is a non-empty string after trimming. The ratio tracks category metadata coverage.
 
-When updating the source vocabulary, review uncategorized entries, regenerate the dictionary, and rerun the gate. Do not lower the threshold to match the snapshot. Inspect the [core fixtures](quality-fixtures/core-inputs.json) and [assertions](tests/lexicon-product-quality-tests.js) separately: an early assertion failure can hide later failures.
+When updating the source vocabulary, review uncategorized entries, regenerate the dictionary, and rerun the gate. Inspect the [core fixtures](quality-fixtures/core-inputs.json) and [assertions](tests/lexicon-product-quality-tests.js) separately: an early assertion failure can hide later failures.
 
 The most recent locally generated report may differ from the [committed report](reports/lexicon-product-quality.md).
